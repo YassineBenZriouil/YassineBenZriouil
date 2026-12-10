@@ -1,0 +1,36 @@
+name: Update stats
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate stats SVGs
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.TROPHY_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/stats-dark.svg assets/stats-light.svg
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "update stats"
+            git push
+          fi
