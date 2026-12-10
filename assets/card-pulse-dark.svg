@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Pulse</title>
+  <desc id="desc">Pulse. Audio, Visualization, Web. Real-time FFT audio visuals in the browser. Drawing: spectrum analyser bars.</desc>
+  <style>.s{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif}.m{font-family:ui-monospace, 'SF Mono', Menlo, monospace}.lbl{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif;font-weight:600;letter-spacing:0.12em}</style>
+  <rect x="0.5" y="0.5" width="579" height="219" rx="16" fill="#111111" stroke="#2a2a2a"/>
+  <text class="lbl" x="32" y="52" font-size="14" fill="#8a8a8a">AUDIO · VISUALIZATION · WEB</text>
+  <text class="s" x="30" y="116" font-size="44" font-weight="700" letter-spacing="-0.04em" fill="#ffffff">Pulse</text>
+  <text class="s" x="32" y="184" font-size="20" fill="#c7c7c7">Real-time FFT audio visuals in the browser.</text>
+  <g transform="translate(468 32)" stroke-width="1.75"><g stroke="#ffffff" stroke-width="3" stroke-linecap="round"><path d="M8 66V52"/><path d="M16 66V38"/><path d="M24 66V22"/><path d="M32 66V8"/><path d="M40 66V26"/><path d="M48 66V16"/><path d="M56 66V36"/><path d="M64 66V46"/><path d="M72 66V56"/></g><path d="M2 74H78" stroke="#6e6e6e"/></g>
+</svg>

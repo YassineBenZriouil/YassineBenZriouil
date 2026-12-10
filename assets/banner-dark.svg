@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Yassine Ben Zriouil, software developer</title>
+  <desc id="desc">Yassine Ben Zriouil, software developer for web, mobile and desktop. A terminal window lists four projects: DRASIL (filesystem, Rust), Y-Player (media, C++), ATLAS (automation, Python) and Spendly (mobile, React Native).</desc>
+  <style>.s{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif}.m{font-family:ui-monospace, 'SF Mono', Menlo, monospace}.lbl{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif;font-weight:600;letter-spacing:0.12em}.cur{animation:blink 1.1s step-end infinite}@keyframes blink{0%{fill-opacity:1}50%{fill-opacity:0}100%{fill-opacity:0}}@media (prefers-reduced-motion: reduce){.cur{animation:none}}</style>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="#000000" stroke="#2a2a2a"/>
+  <text class="lbl" x="56" y="76" font-size="15" fill="#8a8a8a">SOFTWARE DEVELOPER</text>
+  <text class="s" x="52" y="152" font-size="68" font-weight="700" letter-spacing="-0.04em" fill="#ffffff">Yassine</text>
+  <text class="s" x="52" y="222" font-size="68" font-weight="700" letter-spacing="-0.04em" fill="#ffffff">Ben Zriouil</text>
+  <text class="s" x="56" y="268" font-size="21" fill="#c7c7c7">Web, mobile and desktop software.</text>
+
+  <rect x="640.5" y="32.5" width="519" height="255" rx="12" fill="#111111" stroke="#2a2a2a"/>
+  <g stroke="#6e6e6e" stroke-width="1.5">
+    <circle cx="668" cy="58" r="5"/>
+    <circle cx="686" cy="58" r="5"/>
+    <circle cx="704" cy="58" r="5"/>
+  </g>
+  <text class="m" x="900.0" y="63" font-size="14" text-anchor="middle" fill="#8a8a8a">~/work</text>
+  <path d="M641 84.5H1159" stroke="#2a2a2a"/>
+  <g class="m" font-size="16">
+    <text x="672" y="118" fill="#ffffff"><tspan fill="#6e6e6e">$</tspan> ls projects</text>
+    <text x="672" y="144" fill="#ffffff" font-weight="600">drasil</text>
+    <text x="800" y="144" fill="#c7c7c7">filesystem</text>
+    <text x="944" y="144" fill="#8a8a8a">Rust</text>
+    <text x="672" y="172" fill="#ffffff" font-weight="600">y-player</text>
+    <text x="800" y="172" fill="#c7c7c7">media</text>
+    <text x="944" y="172" fill="#8a8a8a">C++</text>
+    <text x="672" y="200" fill="#ffffff" font-weight="600">atlas</text>
+    <text x="800" y="200" fill="#c7c7c7">automation</text>
+    <text x="944" y="200" fill="#8a8a8a">Python</text>
+    <text x="672" y="228" fill="#ffffff" font-weight="600">spendly</text>
+    <text x="800" y="228" fill="#c7c7c7">mobile</text>
+    <text x="944" y="228" fill="#8a8a8a">React Native</text>
+    <text x="672" y="260" fill="#ffffff"><tspan fill="#6e6e6e">$</tspan> <tspan class="cur">█</tspan></text>
+  </g>
+</svg>

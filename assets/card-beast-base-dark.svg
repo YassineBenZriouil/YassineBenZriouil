@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Beast Base</title>
+  <desc id="desc">Beast Base. Data, Product, Web. Large structured collections, easier to explore. Drawing: a database cylinder.</desc>
+  <style>.s{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif}.m{font-family:ui-monospace, 'SF Mono', Menlo, monospace}.lbl{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif;font-weight:600;letter-spacing:0.12em}</style>
+  <rect x="0.5" y="0.5" width="579" height="219" rx="16" fill="#111111" stroke="#2a2a2a"/>
+  <text class="lbl" x="32" y="52" font-size="14" fill="#8a8a8a">DATA · PRODUCT · WEB</text>
+  <text class="s" x="30" y="116" font-size="44" font-weight="700" letter-spacing="-0.04em" fill="#ffffff">Beast Base</text>
+  <text class="s" x="32" y="184" font-size="20" fill="#c7c7c7">Large structured collections, easier to explore.</text>
+  <g transform="translate(468 32)" stroke-width="1.75"><g stroke="#ffffff"><ellipse cx="40" cy="14" rx="28" ry="8"/><path d="M12 14V62a28 8 0 0 0 56 0V14"/></g><g stroke="#6e6e6e"><path d="M12 30a28 8 0 0 0 56 0"/><path d="M12 46a28 8 0 0 0 56 0"/></g></g>
+</svg>

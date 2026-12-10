@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="428" viewBox="0 0 1200 428" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Stack</title>
+  <desc id="desc">Languages and tools, grouped by area. Languages: JavaScript, TypeScript, Python, PHP, Dart, Rust, C++, C#, HTML, CSS, SQL. Web: React, Next.js, Node.js, Express, Laravel, Django. Mobile: React Native, Expo, Flutter. Desktop &amp; native: Rust, C++, Qt, Tauri, Electron. Games: Unity, Godot. Data: PostgreSQL, MySQL, SQLite, MongoDB, Firebase. Workflow: Git, Docker, Linux, Windows.</desc>
+  <style>.s{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif}.m{font-family:ui-monospace, 'SF Mono', Menlo, monospace}.lbl{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif;font-weight:600;letter-spacing:0.12em}</style>
+  <rect x="0.5" y="0.5" width="1199" height="427" rx="16" fill="#fafafa" stroke="#d5d5d5"/>
+  <text class="lbl" x="40" y="63.0" font-size="14" fill="#6e6e73">LANGUAGES</text>
+  <rect x="272.5" y="40.5" width="120" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="332.5" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">JavaScript</text>
+  <rect x="401.5" y="40.5" width="120" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="461.5" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">TypeScript</text>
+  <rect x="530.5" y="40.5" width="83" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="572.0" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Python</text>
+  <rect x="622.5" y="40.5" width="55" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="650.0" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">PHP</text>
+  <rect x="686.5" y="40.5" width="64" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="718.5" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Dart</text>
+  <rect x="759.5" y="40.5" width="64" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="791.5" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Rust</text>
+  <rect x="832.5" y="40.5" width="55" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="860.0" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">C++</text>
+  <rect x="896.5" y="40.5" width="46" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="919.5" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">C#</text>
+  <rect x="951.5" y="40.5" width="64" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="983.5" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">HTML</text>
+  <rect x="1024.5" y="40.5" width="55" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="1052.0" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">CSS</text>
+  <rect x="1088.5" y="40.5" width="55" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="1116.0" y="63.0" font-size="15" text-anchor="middle" fill="#1d1d1f">SQL</text>
+  <path d="M40 84.5H1160" stroke="#d5d5d5" stroke-opacity="0.6"/>
+  <text class="lbl" x="40" y="115.0" font-size="14" fill="#6e6e73">WEB</text>
+  <rect x="272.5" y="92.5" width="73" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="309.0" y="115.0" font-size="15" text-anchor="middle" fill="#1d1d1f">React</text>
+  <rect x="354.5" y="92.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="400.5" y="115.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Next.js</text>
+  <rect x="455.5" y="92.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="501.5" y="115.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Node.js</text>
+  <rect x="556.5" y="92.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="602.5" y="115.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Express</text>
+  <rect x="657.5" y="92.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="703.5" y="115.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Laravel</text>
+  <rect x="758.5" y="92.5" width="83" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="800.0" y="115.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Django</text>
+  <path d="M40 136.5H1160" stroke="#d5d5d5" stroke-opacity="0.6"/>
+  <text class="lbl" x="40" y="167.0" font-size="14" fill="#6e6e73">MOBILE</text>
+  <rect x="272.5" y="144.5" width="139" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="342.0" y="167.0" font-size="15" text-anchor="middle" fill="#1d1d1f">React Native</text>
+  <rect x="420.5" y="144.5" width="64" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="452.5" y="167.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Expo</text>
+  <rect x="493.5" y="144.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="539.5" y="167.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Flutter</text>
+  <path d="M40 188.5H1160" stroke="#d5d5d5" stroke-opacity="0.6"/>
+  <text class="lbl" x="40" y="219.0" font-size="14" fill="#6e6e73">DESKTOP &amp; NATIVE</text>
+  <rect x="272.5" y="196.5" width="64" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="304.5" y="219.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Rust</text>
+  <rect x="345.5" y="196.5" width="55" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="373.0" y="219.0" font-size="15" text-anchor="middle" fill="#1d1d1f">C++</text>
+  <rect x="409.5" y="196.5" width="46" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="432.5" y="219.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Qt</text>
+  <rect x="464.5" y="196.5" width="73" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="501.0" y="219.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Tauri</text>
+  <rect x="546.5" y="196.5" width="101" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="597.0" y="219.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Electron</text>
+  <path d="M40 240.5H1160" stroke="#d5d5d5" stroke-opacity="0.6"/>
+  <text class="lbl" x="40" y="271.0" font-size="14" fill="#6e6e73">GAMES</text>
+  <rect x="272.5" y="248.5" width="73" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="309.0" y="271.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Unity</text>
+  <rect x="354.5" y="248.5" width="73" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="391.0" y="271.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Godot</text>
+  <path d="M40 292.5H1160" stroke="#d5d5d5" stroke-opacity="0.6"/>
+  <text class="lbl" x="40" y="323.0" font-size="14" fill="#6e6e73">DATA</text>
+  <rect x="272.5" y="300.5" width="120" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="332.5" y="323.0" font-size="15" text-anchor="middle" fill="#1d1d1f">PostgreSQL</text>
+  <rect x="401.5" y="300.5" width="73" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="438.0" y="323.0" font-size="15" text-anchor="middle" fill="#1d1d1f">MySQL</text>
+  <rect x="483.5" y="300.5" width="83" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="525.0" y="323.0" font-size="15" text-anchor="middle" fill="#1d1d1f">SQLite</text>
+  <rect x="575.5" y="300.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="621.5" y="323.0" font-size="15" text-anchor="middle" fill="#1d1d1f">MongoDB</text>
+  <rect x="676.5" y="300.5" width="101" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="727.0" y="323.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Firebase</text>
+  <path d="M40 344.5H1160" stroke="#d5d5d5" stroke-opacity="0.6"/>
+  <text class="lbl" x="40" y="375.0" font-size="14" fill="#6e6e73">WORKFLOW</text>
+  <rect x="272.5" y="352.5" width="55" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="300.0" y="375.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Git</text>
+  <rect x="336.5" y="352.5" width="83" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="378.0" y="375.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Docker</text>
+  <rect x="428.5" y="352.5" width="73" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="465.0" y="375.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Linux</text>
+  <rect x="510.5" y="352.5" width="92" height="35" rx="8" stroke="#d5d5d5" fill="#ffffff"/>
+  <text class="m" x="556.5" y="375.0" font-size="15" text-anchor="middle" fill="#1d1d1f">Windows</text>
+</svg>

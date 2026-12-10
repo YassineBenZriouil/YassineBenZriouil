@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ybz.vercel.app</title>
+  <desc id="desc">Footer: a terminal prompt opening ybz.vercel.app, with a blinking cursor.</desc>
+  <style>.s{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif}.m{font-family:ui-monospace, 'SF Mono', Menlo, monospace}.lbl{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif;font-weight:600;letter-spacing:0.12em}.cur{animation:blink 1.1s step-end infinite}@keyframes blink{0%{fill-opacity:1}50%{fill-opacity:0}100%{fill-opacity:0}}@media (prefers-reduced-motion: reduce){.cur{animation:none}}</style>
+  <path d="M0 0.5H1200" stroke="#2a2a2a"/>
+  <text class="m" x="0" y="48" font-size="16" fill="#ffffff"><tspan fill="#6e6e6e">$</tspan> open ybz.vercel.app <tspan class="cur">█</tspan></text>
+  <text class="s" x="1200" y="48" font-size="16" text-anchor="end" fill="#8a8a8a">Thanks for stopping by.</text>
+</svg>
