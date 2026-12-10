@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">04 What I'm into</title>
-  <desc id="desc">Section heading: What I'm into.</desc>
-  <style>.s{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif}.m{font-family:ui-monospace, 'SF Mono', Menlo, monospace}.lbl{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif;font-weight:600;letter-spacing:0.12em}</style>
-  <text class="m" x="0" y="40" font-size="15" fill="#6e6e6e">04</text>
-  <text class="lbl" x="40" y="40" font-size="16" fill="#ffffff">WHAT I'M INTO</text>
-  <path d="M0 63.5H1200" stroke="#2a2a2a"/>
-</svg>
