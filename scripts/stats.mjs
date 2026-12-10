@@ -139,13 +139,14 @@ async function fetchStats(login) {
   const rest = ranked.slice(TOP).reduce((a, [, size]) => a + size, 0);
   if (rest > 0) languages.push({ name: 'Other', share: rest / total, other: true });
 
-  const created = new Date(user.createdAt);
-  const years = (Date.now() - created.getTime()) / (365.25 * 24 * 3600 * 1000);
+  // Started in 2020, before this account existed; count from then, not from createdAt.
+  const START_YEAR = 2020;
+  const years = new Date().getUTCFullYear() - START_YEAR;
 
   return {
     login,
     name: user.name || login,
-    since: created.getUTCFullYear(),
+    since: START_YEAR,
     metrics: [
       { label: 'Commits', value: commits },
       { label: 'Pull requests', value: user.pullRequests.totalCount },
@@ -154,7 +155,7 @@ async function fetchStats(login) {
       { label: 'Public repos', value: user.repositories.totalCount },
       { label: 'Stars earned', value: stars },
       { label: 'Followers', value: user.followers.totalCount },
-      { label: 'Years on GitHub', value: years, decimals: 1 },
+      { label: 'Years on GitHub', value: years },
     ],
     languages,
   };
