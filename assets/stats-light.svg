@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats for Yassine</title>
-<desc id="desc">Commits: 1.3k, Pull requests: 70, Contributions, 12 months: 1.1k, Longest streak, days: 15, Public repos: 24, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 50%, Swift 21%, Python 14%, C++ 5.1%, CSS 4.8%, Rust 2%, Other 3.1%.</desc>
+<desc id="desc">Commits: 1.5k, Pull requests: 70, Contributions, 12 months: 1.3k, Longest streak, days: 16, Public repos: 27, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 49%, Swift 19%, Python 14%, Rust 5.9%, CSS 5.2%, C++ 4.5%, Other 2.8%.</desc>
 <defs>
 <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f5f5f7"/><rect width="2" height="6" fill="#8e8e93"/></pattern>
 <clipPath id="bar"><rect x="64" y="496" width="1072" height="12" rx="6"/></clipPath>
@@ -22,7 +22,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g class="hero">
 <rect x="40" y="136" width="268" height="128" rx="16" fill="#1d1d1f"/>
 <text class="label" x="64" y="172">Commits</text>
-<text class="value" x="62" y="238">1.3k</text>
+<text class="value" x="62" y="238">1.5k</text>
 </g>
 <g>
 <rect x="324.5" y="136.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
@@ -32,17 +32,17 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g>
 <rect x="608.5" y="136.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
 <text class="label" x="632" y="172">Contributions, 12 months</text>
-<text class="value" x="630" y="238">1.1k</text>
+<text class="value" x="630" y="238">1.3k</text>
 </g>
 <g>
 <rect x="892.5" y="136.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
 <text class="label" x="916" y="172">Longest streak, days</text>
-<text class="value" x="914" y="238">15</text>
+<text class="value" x="914" y="238">16</text>
 </g>
 <g>
 <rect x="40.5" y="280.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
 <text class="label" x="64" y="316">Public repos</text>
-<text class="value" x="62" y="382">24</text>
+<text class="value" x="62" y="382">27</text>
 </g>
 <g>
 <rect x="324.5" y="280.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
@@ -64,33 +64,33 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <text class="label" x="1136" y="464" text-anchor="end">By bytes, own repositories</text>
 <g clip-path="url(#bar)">
 <rect x="64" y="496" width="1072" height="12" fill="#ffffff"/>
-<rect x="64.00" y="496" width="536.05" height="12" fill="#1d1d1f"/>
-<rect x="602.05" y="496" width="223.02" height="12" fill="#48484a"/>
-<rect x="827.07" y="496" width="146.16" height="12" fill="#6e6e73"/>
-<rect x="975.23" y="496" width="52.29" height="12" fill="#8e8e93"/>
-<rect x="1029.52" y="496" width="49.91" height="12" fill="#aeaeb2"/>
-<rect x="1081.43" y="496" width="19.30" height="12" fill="#d1d1d6"/>
-<rect x="1102.73" y="496" width="33.27" height="12" fill="url(#hatch)"/>
+<rect x="64.00" y="496" width="520.07" height="12" fill="#1d1d1f"/>
+<rect x="586.07" y="496" width="198.16" height="12" fill="#48484a"/>
+<rect x="786.23" y="496" width="151.59" height="12" fill="#6e6e73"/>
+<rect x="939.82" y="496" width="61.41" height="12" fill="#8e8e93"/>
+<rect x="1003.23" y="496" width="53.26" height="12" fill="#aeaeb2"/>
+<rect x="1058.49" y="496" width="45.80" height="12" fill="#d1d1d6"/>
+<rect x="1106.29" y="496" width="29.71" height="12" fill="url(#hatch)"/>
 </g>
 <rect x="64" y="537" width="12" height="12" rx="3" fill="#1d1d1f"/>
 <text class="lang" x="86" y="548">TypeScript</text>
-<text class="share" x="86" y="572">50%</text>
+<text class="share" x="86" y="572">49%</text>
 <rect x="217.14285714285714" y="537" width="12" height="12" rx="3" fill="#48484a"/>
 <text class="lang" x="239.14285714285714" y="548">Swift</text>
-<text class="share" x="239.14285714285714" y="572">21%</text>
+<text class="share" x="239.14285714285714" y="572">19%</text>
 <rect x="370.2857142857143" y="537" width="12" height="12" rx="3" fill="#6e6e73"/>
 <text class="lang" x="392.2857142857143" y="548">Python</text>
 <text class="share" x="392.2857142857143" y="572">14%</text>
 <rect x="523.4285714285714" y="537" width="12" height="12" rx="3" fill="#8e8e93"/>
-<text class="lang" x="545.4285714285714" y="548">C++</text>
-<text class="share" x="545.4285714285714" y="572">5.1%</text>
+<text class="lang" x="545.4285714285714" y="548">Rust</text>
+<text class="share" x="545.4285714285714" y="572">5.9%</text>
 <rect x="676.5714285714286" y="537" width="12" height="12" rx="3" fill="#aeaeb2"/>
 <text class="lang" x="698.5714285714286" y="548">CSS</text>
-<text class="share" x="698.5714285714286" y="572">4.8%</text>
+<text class="share" x="698.5714285714286" y="572">5.2%</text>
 <rect x="829.7142857142857" y="537" width="12" height="12" rx="3" fill="#d1d1d6" stroke="#6e6e73" stroke-width="1"/>
-<text class="lang" x="851.7142857142857" y="548">Rust</text>
-<text class="share" x="851.7142857142857" y="572">2%</text>
+<text class="lang" x="851.7142857142857" y="548">C++</text>
+<text class="share" x="851.7142857142857" y="572">4.5%</text>
 <rect x="983.3571428571429" y="537.5" width="11" height="11" rx="3" fill="url(#hatch)" stroke="#8e8e93"/>
 <text class="lang" x="1004.8571428571429" y="548">Other</text>
-<text class="share" x="1004.8571428571429" y="572">3.1%</text>
+<text class="share" x="1004.8571428571429" y="572">2.8%</text>
 </svg>
