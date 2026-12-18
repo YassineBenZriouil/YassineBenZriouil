@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats for Yassine</title>
-<desc id="desc">Commits: 1.6k, Pull requests: 70, Contributions, 12 months: 1.4k, Longest streak, days: 19, Public repos: 30, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 48%, Swift 23%, Python 12%, Rust 5.1%, CSS 5.1%, C++ 3.9%, Other 2.5%.</desc>
+<desc id="desc">Commits: 1.6k, Pull requests: 70, Contributions, 12 months: 1.4k, Longest streak, days: 20, Public repos: 30, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 48%, Swift 23%, Python 12%, Rust 5.1%, CSS 5.1%, C++ 3.9%, Other 2.5%.</desc>
 <defs>
 <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f5f5f7"/><rect width="2" height="6" fill="#8e8e93"/></pattern>
 <clipPath id="bar"><rect x="64" y="496" width="1072" height="12" rx="6"/></clipPath>
@@ -37,7 +37,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g>
 <rect x="892.5" y="136.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
 <text class="label" x="916" y="172">Longest streak, days</text>
-<text class="value" x="914" y="238">19</text>
+<text class="value" x="914" y="238">20</text>
 </g>
 <g>
 <rect x="40.5" y="280.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
@@ -64,12 +64,12 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <text class="label" x="1136" y="464" text-anchor="end">By bytes, own repositories</text>
 <g clip-path="url(#bar)">
 <rect x="64" y="496" width="1072" height="12" fill="#ffffff"/>
-<rect x="64.00" y="496" width="508.12" height="12" fill="#1d1d1f"/>
-<rect x="574.12" y="496" width="248.62" height="12" fill="#48484a"/>
-<rect x="824.74" y="496" width="131.36" height="12" fill="#6e6e73"/>
-<rect x="958.10" y="496" width="52.97" height="12" fill="#8e8e93"/>
-<rect x="1013.07" y="496" width="52.75" height="12" fill="#aeaeb2"/>
-<rect x="1067.83" y="496" width="39.44" height="12" fill="#d1d1d6"/>
+<rect x="64.00" y="496" width="507.95" height="12" fill="#1d1d1f"/>
+<rect x="573.95" y="496" width="248.90" height="12" fill="#48484a"/>
+<rect x="824.85" y="496" width="131.31" height="12" fill="#6e6e73"/>
+<rect x="958.16" y="496" width="52.95" height="12" fill="#8e8e93"/>
+<rect x="1013.12" y="496" width="52.73" height="12" fill="#aeaeb2"/>
+<rect x="1067.85" y="496" width="39.42" height="12" fill="#d1d1d6"/>
 <rect x="1109.27" y="496" width="26.73" height="12" fill="url(#hatch)"/>
 </g>
 <rect x="64" y="537" width="12" height="12" rx="3" fill="#1d1d1f"/>
