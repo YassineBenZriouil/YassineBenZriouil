@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats for Yassine</title>
-<desc id="desc">Commits: 1.6k, Pull requests: 70, Contributions, 12 months: 1.4k, Longest streak, days: 20, Public repos: 30, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 48%, Swift 23%, Python 12%, Rust 5.1%, CSS 5.1%, C++ 3.9%, Other 2.5%.</desc>
+<desc id="desc">Commits: 1.7k, Pull requests: 70, Contributions, 12 months: 1.5k, Longest streak, days: 21, Public repos: 30, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 48%, Swift 23%, Python 12%, Rust 5.1%, CSS 5.1%, C++ 3.9%, Other 2.5%.</desc>
 <defs>
 <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#111111"/><rect width="2" height="6" fill="#4a4a4a"/></pattern>
 <clipPath id="bar"><rect x="64" y="496" width="1072" height="12" rx="6"/></clipPath>
@@ -22,7 +22,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g class="hero">
 <rect x="40" y="136" width="268" height="128" rx="16" fill="#ffffff"/>
 <text class="label" x="64" y="172">Commits</text>
-<text class="value" x="62" y="238">1.6k</text>
+<text class="value" x="62" y="238">1.7k</text>
 </g>
 <g>
 <rect x="324.5" y="136.5" width="267" height="127" rx="15.5" fill="#111111" stroke="#1e1e1e"/>
@@ -32,12 +32,12 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g>
 <rect x="608.5" y="136.5" width="267" height="127" rx="15.5" fill="#111111" stroke="#1e1e1e"/>
 <text class="label" x="632" y="172">Contributions, 12 months</text>
-<text class="value" x="630" y="238">1.4k</text>
+<text class="value" x="630" y="238">1.5k</text>
 </g>
 <g>
 <rect x="892.5" y="136.5" width="267" height="127" rx="15.5" fill="#111111" stroke="#1e1e1e"/>
 <text class="label" x="916" y="172">Longest streak, days</text>
-<text class="value" x="914" y="238">20</text>
+<text class="value" x="914" y="238">21</text>
 </g>
 <g>
 <rect x="40.5" y="280.5" width="267" height="127" rx="15.5" fill="#111111" stroke="#1e1e1e"/>
