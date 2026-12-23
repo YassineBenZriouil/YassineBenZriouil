@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats for Yassine</title>
-<desc id="desc">Commits: 1.7k, Pull requests: 70, Contributions, 12 months: 1.6k, Longest streak, days: 24, Public repos: 31, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 44%, Swift 22%, Rust 12%, Python 11%, CSS 4.9%, C++ 3.5%, Other 2.3%.</desc>
+<desc id="desc">Commits: 1.8k, Pull requests: 70, Contributions, 12 months: 1.6k, Longest streak, days: 26, Public repos: 31, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 44%, Swift 22%, Rust 12%, Python 11%, CSS 4.9%, C++ 3.5%, Other 2.3%.</desc>
 <defs>
 <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f5f5f7"/><rect width="2" height="6" fill="#8e8e93"/></pattern>
 <clipPath id="bar"><rect x="64" y="496" width="1072" height="12" rx="6"/></clipPath>
@@ -22,7 +22,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g class="hero">
 <rect x="40" y="136" width="268" height="128" rx="16" fill="#1d1d1f"/>
 <text class="label" x="64" y="172">Commits</text>
-<text class="value" x="62" y="238">1.7k</text>
+<text class="value" x="62" y="238">1.8k</text>
 </g>
 <g>
 <rect x="324.5" y="136.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
@@ -37,7 +37,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g>
 <rect x="892.5" y="136.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
 <text class="label" x="916" y="172">Longest streak, days</text>
-<text class="value" x="914" y="238">24</text>
+<text class="value" x="914" y="238">26</text>
 </g>
 <g>
 <rect x="40.5" y="280.5" width="267" height="127" rx="15.5" fill="#f5f5f7" stroke="#e5e5e5"/>
