@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" alt="Yassine Ben Zriouil, software developer" width="100%" />
+  <img src="assets/banner-light.svg" alt="Yassine Ben Zriouil, software engineer" width="100%" />
 </picture>
 
-I'm Yassine, a software developer from Rabat, Morocco. I started out making websites and mobile apps. These days I mostly build desktop apps and play around with Rust and C++. I like knowing what's going on under the hood, so my projects keep getting closer to the OS.
+I'm Yassine, a software engineer from Rabat, Morocco. I started out making websites and mobile apps. These days I mostly build desktop apps and play around with Rust and C++. I like knowing what's going on under the hood, so my projects keep getting closer to the OS.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
