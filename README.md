@@ -24,4 +24,4 @@ I'm Yassine, a software developer from Rabat, Morocco. I started out making webs
   <img src="https://github-profile-trophy-ybz.vercel.app/?username=YassineBenZriouil&amp;column=-1&amp;margin-w=12&amp;margin-h=12&amp;theme=ybz_light" alt="GitHub trophies for Yassine Ben Zriouil" width="100%" />
 </picture>
 
-<a href="https://ybz.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" /><img src="assets/footer-light.svg" alt="ybz.vercel.app" width="100%" /></picture></a>
+<a href="https://yassine.benzriouil.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" /><img src="assets/footer-light.svg" alt="yassine.benzriouil.com" width="100%" /></picture></a>
