@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats for Yassine</title>
-<desc id="desc">Commits: 1.8k, Pull requests: 70, Contributions, 12 months: 1.6k, Longest streak, days: 26, Public repos: 31, Stars earned: 1, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 44%, Swift 22%, Rust 12%, Python 11%, CSS 4.9%, C++ 3.5%, Other 2.3%.</desc>
+<desc id="desc">Commits: 1.8k, Pull requests: 70, Contributions, 12 months: 1.6k, Longest streak, days: 26, Public repos: 31, Stars earned: 2, Followers: 7, Years on GitHub: 6. Top languages by bytes of code: TypeScript 44%, Swift 22%, Rust 12%, Python 11%, CSS 5%, C++ 3.5%, Other 2.3%.</desc>
 <defs>
 <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#111111"/><rect width="2" height="6" fill="#4a4a4a"/></pattern>
 <clipPath id="bar"><rect x="64" y="496" width="1072" height="12" rx="6"/></clipPath>
@@ -47,7 +47,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <g>
 <rect x="324.5" y="280.5" width="267" height="127" rx="15.5" fill="#111111" stroke="#1e1e1e"/>
 <text class="label" x="348" y="316">Stars earned</text>
-<text class="value" x="346" y="382">1</text>
+<text class="value" x="346" y="382">2</text>
 </g>
 <g>
 <rect x="608.5" y="280.5" width="267" height="127" rx="15.5" fill="#111111" stroke="#1e1e1e"/>
@@ -64,13 +64,13 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <text class="label" x="1136" y="464" text-anchor="end">By bytes, own repositories</text>
 <g clip-path="url(#bar)">
 <rect x="64" y="496" width="1072" height="12" fill="#0a0a0a"/>
-<rect x="64.00" y="496" width="467.83" height="12" fill="#ffffff"/>
-<rect x="533.83" y="496" width="232.75" height="12" fill="#c7c7c7"/>
-<rect x="768.58" y="496" width="130.48" height="12" fill="#999999"/>
-<rect x="901.06" y="496" width="118.71" height="12" fill="#6e6e6e"/>
-<rect x="1021.77" y="496" width="50.90" height="12" fill="#4a4a4a"/>
-<rect x="1074.67" y="496" width="35.10" height="12" fill="#2a2a2a"/>
-<rect x="1111.77" y="496" width="24.23" height="12" fill="url(#hatch)"/>
+<rect x="64.00" y="496" width="468.35" height="12" fill="#ffffff"/>
+<rect x="534.35" y="496" width="232.40" height="12" fill="#c7c7c7"/>
+<rect x="768.74" y="496" width="130.28" height="12" fill="#999999"/>
+<rect x="901.03" y="496" width="118.53" height="12" fill="#6e6e6e"/>
+<rect x="1021.55" y="496" width="51.11" height="12" fill="#4a4a4a"/>
+<rect x="1074.66" y="496" width="35.04" height="12" fill="#2a2a2a"/>
+<rect x="1111.71" y="496" width="24.29" height="12" fill="url(#hatch)"/>
 </g>
 <rect x="64" y="537" width="12" height="12" rx="3" fill="#ffffff"/>
 <text class="lang" x="86" y="548">TypeScript</text>
@@ -86,7 +86,7 @@ text{font-family:ui-sans-serif, system-ui, -apple-system, 'SF Pro Display', 'Seg
 <text class="share" x="545.4285714285714" y="572">11%</text>
 <rect x="676.5714285714286" y="537" width="12" height="12" rx="3" fill="#4a4a4a" stroke="#8a8a8a" stroke-width="1"/>
 <text class="lang" x="698.5714285714286" y="548">CSS</text>
-<text class="share" x="698.5714285714286" y="572">4.9%</text>
+<text class="share" x="698.5714285714286" y="572">5%</text>
 <rect x="829.7142857142857" y="537" width="12" height="12" rx="3" fill="#2a2a2a" stroke="#8a8a8a" stroke-width="1"/>
 <text class="lang" x="851.7142857142857" y="548">C++</text>
 <text class="share" x="851.7142857142857" y="572">3.5%</text>
